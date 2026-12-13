@@ -1,0 +1,13 @@
+[package]
+name = "MovieSystem"
+version = "0.1.0"
+cjc-version = "1.0.5"
+output-type = "executable"
+src-dir = "src"
+compile-option = "-Lnative -lmoviecrypto -lcrypto -lstdx.encoding.json -lstdx.serialization.serialization -ldl"
+
+[dependencies]
+mariadb = { git = "https://gitcode.com/Cangjie-SIG/mariadb-driver.git", tag = "2.0.2" }
+
+[target.x86_64-unknown-linux-gnu.bin-dependencies]
+path-option = ["${CANGJIE_STDX_PATH}"]
